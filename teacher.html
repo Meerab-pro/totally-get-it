@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For teachers: I Totally Get It</title>
+  <meta name="description" content="A five-minute lesson start: rate it, build it, crash it, explain it.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="read">
+    <a class="noprint" href="index.html">Back to the app</a>
+    <div class="noprint">
+      <h1>The best first 5 minutes of a lesson.</h1>
+      <p class="big">Students find out what they don’t know, laugh about it, and want the answer.</p>
+      <h2>How to run it</h2>
+      <ol class="steps">
+        <li><strong>Minute 1: Rate it.</strong> Everyone writes a score from 1 to 10. “How well do you know how a bicycle works?”</li>
+        <li><strong>Minute 2: Build it.</strong> In pairs, on a phone, or on the sheet below. No looking at real bicycles.</li>
+        <li><strong>Minute 3: Crash it.</strong> Ride it. Let them laugh. Ask: “What went wrong?”</li>
+        <li><strong>Minute 4: Fix it and explain it.</strong> One student explains to the other why the new one works.</li>
+        <li><strong>Minute 5: Be honest.</strong> “What was your real score at the start?” Then: “What else do we only think we know?”</li>
+      </ol>
+      <h2>It fits</h2>
+      <ul><li><strong>Bicycle:</strong> forces, triangles, simple machines</li><li><strong>Bulb:</strong> electric circuits</li><li><strong>Summer:</strong> seasons, Earth and the Sun</li></ul>
+      <p>No accounts. No names. Nothing is sent anywhere.</p>
+      <p><button type="button" class="main" onclick="print()">Print the sheet</button></p>
+    </div>
+    <div class="sheet"><h2 style="margin:0">Finish the bicycle. No peeking!</h2><p>My score before: ____ out of 10</p><svg id="sheet" viewBox="150 70 700 440" role="img" aria-label="Two wheels, a seat, handlebars and pedals with nothing joining them"></svg><p>What did I get wrong, and why does the real one work?</p><div class="lines"></div><div class="lines"></div><p>My honest score: ____ out of 10</p></div>
+  </main>
+  <script src="js/rules.js"></script><script src="js/bike-scene.js"></script>
+  <script>document.getElementById("sheet").innerHTML = BikeScene.draw([], null, {});</script>
+</body>
+</html>
